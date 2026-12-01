@@ -1,0 +1,8 @@
+7
+addNum 7
+addNum -3
+findMedian
+addNum 4
+findMedian
+addNum 8
+findMedian

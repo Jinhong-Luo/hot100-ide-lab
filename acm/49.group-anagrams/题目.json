@@ -1,0 +1,7 @@
+{
+  "id": "49",
+  "title": "字母异位词分组",
+  "checker": "anagram_groups",
+  "timeout": 5,
+  "说明": "本地 ACM 输入输出协议。测试数据为自编练习用例。"
+}

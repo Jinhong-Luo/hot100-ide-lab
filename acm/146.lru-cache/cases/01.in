@@ -1,0 +1,9 @@
+2 8
+put 7 40
+put 9 60
+get 7
+put 5 30
+get 9
+get 5
+put 7 42
+get 7

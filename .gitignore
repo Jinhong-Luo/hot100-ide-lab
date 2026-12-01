@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.lnk
+*.code-profile
+/.acm-backup/
+/学习记录.md
+/MHA.py
+/problems/
+/cases/
+/data/
+/题单.md
+/LeetCode使用说明.md
