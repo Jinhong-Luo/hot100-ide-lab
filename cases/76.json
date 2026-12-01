@@ -1,0 +1,23 @@
+{
+  "题号": "76",
+  "题名": "最小覆盖子串",
+  "结构": {
+    "name": "minWindow",
+    "params": [
+      "string",
+      "string"
+    ],
+    "return": "string"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      "ZBCAABXZ",
+      "AAB"
+    ],
+    [
+      "ABX",
+      "BB"
+    ]
+  ]
+}

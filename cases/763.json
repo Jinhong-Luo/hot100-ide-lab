@@ -1,0 +1,20 @@
+{
+  "题号": "763",
+  "题名": "划分字母区间",
+  "结构": {
+    "name": "partitionLabels",
+    "params": [
+      "string"
+    ],
+    "return": "list<integer>"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      "xyxzzacacq"
+    ],
+    [
+      "qrrqstts"
+    ]
+  ]
+}

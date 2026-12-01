@@ -1,0 +1,20 @@
+{
+  "题号": "118",
+  "题名": "杨辉三角",
+  "结构": {
+    "name": "generate",
+    "params": [
+      "integer"
+    ],
+    "return": "list<list<integer>>"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      4
+    ],
+    [
+      6
+    ]
+  ]
+}

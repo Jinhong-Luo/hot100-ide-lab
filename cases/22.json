@@ -1,0 +1,20 @@
+{
+  "题号": "22",
+  "题名": "括号生成",
+  "结构": {
+    "name": "generateParenthesis",
+    "params": [
+      "integer"
+    ],
+    "return": "list<string>"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      2
+    ],
+    [
+      4
+    ]
+  ]
+}

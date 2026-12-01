@@ -1,0 +1,14 @@
+{
+  "题号": "146",
+  "题名": "LRU 缓存",
+  "结构": {
+    "name": null,
+    "params": [
+      "integer[]",
+      "integer[]"
+    ],
+    "return": "list<String>"
+  },
+  "在线测试": true,
+  "自编输入": []
+}

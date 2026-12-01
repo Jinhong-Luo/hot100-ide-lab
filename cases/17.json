@@ -1,0 +1,20 @@
+{
+  "题号": "17",
+  "题名": "电话号码的字母组合",
+  "结构": {
+    "name": "letterCombinations",
+    "params": [
+      "string"
+    ],
+    "return": "list<string>"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      "6"
+    ],
+    [
+      "9"
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "题号": "236",
+  "题名": "二叉树的最近公共祖先",
+  "结构": {
+    "name": "lowestCommonAncestor",
+    "params": [
+      "TreeNode",
+      "integer",
+      "integer"
+    ],
+    "return": "TreeNode"
+  },
+  "在线测试": true,
+  "自编输入": []
+}

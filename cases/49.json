@@ -1,0 +1,31 @@
+{
+  "题号": "49",
+  "题名": "字母异位词分组",
+  "结构": {
+    "name": "groupAnagrams",
+    "params": [
+      "string[]"
+    ],
+    "return": "list<list<string>>"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      [
+        "tap",
+        "apt",
+        "pat",
+        "sea",
+        "aes"
+      ]
+    ],
+    [
+      [
+        "",
+        "aa",
+        "",
+        "a"
+      ]
+    ]
+  ]
+}

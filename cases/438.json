@@ -1,0 +1,23 @@
+{
+  "题号": "438",
+  "题名": "找到字符串中所有字母异位词",
+  "结构": {
+    "name": "findAnagrams",
+    "params": [
+      "string",
+      "string"
+    ],
+    "return": "list<integer>"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      "acaabca",
+      "aac"
+    ],
+    [
+      "pqrs",
+      "qq"
+    ]
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "题号": "141",
+  "题名": "环形链表",
+  "结构": {
+    "name": "hasCycle",
+    "params": [
+      "ListNode",
+      "integer"
+    ],
+    "return": "boolean"
+  },
+  "在线测试": true,
+  "自编输入": []
+}

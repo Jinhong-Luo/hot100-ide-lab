@@ -1,0 +1,30 @@
+{
+  "题号": "139",
+  "题名": "单词拆分",
+  "结构": {
+    "name": "wordBreak",
+    "params": [
+      "string",
+      "list<string>"
+    ],
+    "return": "boolean"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      "redblueblue",
+      [
+        "blue",
+        "red"
+      ]
+    ],
+    [
+      "redblur",
+      [
+        "red",
+        "blue",
+        "lu"
+      ]
+    ]
+  ]
+}

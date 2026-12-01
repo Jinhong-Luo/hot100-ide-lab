@@ -1,0 +1,23 @@
+{
+  "题号": "72",
+  "题名": "编辑距离",
+  "结构": {
+    "name": "minDistance",
+    "params": [
+      "string",
+      "string"
+    ],
+    "return": "integer"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      "stone",
+      "tones"
+    ],
+    [
+      "",
+      "map"
+    ]
+  ]
+}

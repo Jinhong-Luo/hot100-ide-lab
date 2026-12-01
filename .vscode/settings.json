@@ -1,0 +1,6 @@
+{
+  "leetcode.endpoint": "leetcode-cn",
+  "leetcode.defaultLanguage": "python3",
+  "leetcode.showCommentDescription": false,
+  "leetcode.editor.shortcuts": ["test", "submit", "description"]
+}

@@ -1,0 +1,31 @@
+{
+  "题号": "39",
+  "题名": "组合总和",
+  "结构": {
+    "name": "combinationSum",
+    "params": [
+      "integer[]",
+      "integer"
+    ],
+    "return": "list<list<integer>>"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      [
+        3,
+        4,
+        8
+      ],
+      10
+    ],
+    [
+      [
+        4,
+        6,
+        9
+      ],
+      12
+    ]
+  ]
+}

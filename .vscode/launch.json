@@ -10,6 +10,17 @@
       "console": "integratedTerminal",
       "env": {"PYTHONIOENCODING": "utf-8"},
       "justMyCode": true
+    },
+    {
+      "name": "LeetCode：调试当前函数样例",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/tools/run_examples.py",
+      "args": ["${file}"],
+      "cwd": "${workspaceFolder}",
+      "console": "integratedTerminal",
+      "env": {"PYTHONIOENCODING": "utf-8"},
+      "justMyCode": true
     }
   ]
 }

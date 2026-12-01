@@ -1,0 +1,23 @@
+{
+  "题号": "1143",
+  "题名": "最长公共子序列",
+  "结构": {
+    "name": "longestCommonSubsequence",
+    "params": [
+      "string",
+      "string"
+    ],
+    "return": "integer"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      "xbyczd",
+      "yaycz"
+    ],
+    [
+      "pqp",
+      "zzz"
+    ]
+  ]
+}

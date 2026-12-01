@@ -1,0 +1,17 @@
+{
+  "题号": "160",
+  "题名": "相交链表",
+  "结构": {
+    "name": "getIntersectionNode",
+    "params": [
+      "integer",
+      "ListNode",
+      "ListNode",
+      "integer",
+      "integer"
+    ],
+    "return": "ListNode"
+  },
+  "在线测试": true,
+  "自编输入": []
+}

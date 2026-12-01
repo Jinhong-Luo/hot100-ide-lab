@@ -2,10 +2,10 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "ACM：测试当前完整程序",
+      "label": "Hot100：运行当前题目",
       "type": "process",
       "command": "${command:python.interpreterPath}",
-      "args": ["-B", "-X", "utf8", "${workspaceFolder}/tools/run_acm.py", "${file}"],
+      "args": ["-B", "-X", "utf8", "${workspaceFolder}/tools/run_current.py", "${file}"],
       "options": {"cwd": "${workspaceFolder}"},
       "group": {"kind": "build", "isDefault": true},
       "problemMatcher": []

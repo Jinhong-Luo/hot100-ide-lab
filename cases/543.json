@@ -1,0 +1,35 @@
+{
+  "题号": "543",
+  "题名": "二叉树的直径",
+  "结构": {
+    "name": "diameterOfBinaryTree",
+    "params": [
+      "TreeNode"
+    ],
+    "return": "integer"
+  },
+  "在线测试": false,
+  "自编输入": [
+    [
+      [
+        8,
+        4,
+        10,
+        2,
+        6,
+        null,
+        null,
+        1
+      ]
+    ],
+    [
+      [
+        8,
+        null,
+        3,
+        null,
+        7
+      ]
+    ]
+  ]
+}

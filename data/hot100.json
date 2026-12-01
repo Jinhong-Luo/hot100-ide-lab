@@ -1,0 +1,802 @@
+[
+  {
+    "题号": "1",
+    "题名": "两数之和",
+    "分类": "哈希",
+    "难度": "简单",
+    "文件": "problems/1.two-sum.py",
+    "原题": "https://leetcode.cn/problems/two-sum/"
+  },
+  {
+    "题号": "49",
+    "题名": "字母异位词分组",
+    "分类": "哈希",
+    "难度": "中等",
+    "文件": "problems/49.group-anagrams.py",
+    "原题": "https://leetcode.cn/problems/group-anagrams/"
+  },
+  {
+    "题号": "128",
+    "题名": "最长连续序列",
+    "分类": "哈希",
+    "难度": "中等",
+    "文件": "problems/128.longest-consecutive-sequence.py",
+    "原题": "https://leetcode.cn/problems/longest-consecutive-sequence/"
+  },
+  {
+    "题号": "283",
+    "题名": "移动零",
+    "分类": "双指针",
+    "难度": "简单",
+    "文件": "problems/283.move-zeroes.py",
+    "原题": "https://leetcode.cn/problems/move-zeroes/"
+  },
+  {
+    "题号": "11",
+    "题名": "盛最多水的容器",
+    "分类": "双指针",
+    "难度": "中等",
+    "文件": "problems/11.container-with-most-water.py",
+    "原题": "https://leetcode.cn/problems/container-with-most-water/"
+  },
+  {
+    "题号": "15",
+    "题名": "三数之和",
+    "分类": "双指针",
+    "难度": "中等",
+    "文件": "problems/15.3sum.py",
+    "原题": "https://leetcode.cn/problems/3sum/"
+  },
+  {
+    "题号": "42",
+    "题名": "接雨水",
+    "分类": "双指针",
+    "难度": "困难",
+    "文件": "problems/42.trapping-rain-water.py",
+    "原题": "https://leetcode.cn/problems/trapping-rain-water/"
+  },
+  {
+    "题号": "3",
+    "题名": "无重复字符的最长子串",
+    "分类": "滑动窗口",
+    "难度": "中等",
+    "文件": "problems/3.longest-substring-without-repeating-characters.py",
+    "原题": "https://leetcode.cn/problems/longest-substring-without-repeating-characters/"
+  },
+  {
+    "题号": "438",
+    "题名": "找到字符串中所有字母异位词",
+    "分类": "滑动窗口",
+    "难度": "中等",
+    "文件": "problems/438.find-all-anagrams-in-a-string.py",
+    "原题": "https://leetcode.cn/problems/find-all-anagrams-in-a-string/"
+  },
+  {
+    "题号": "560",
+    "题名": "和为 K 的子数组",
+    "分类": "子串",
+    "难度": "中等",
+    "文件": "problems/560.subarray-sum-equals-k.py",
+    "原题": "https://leetcode.cn/problems/subarray-sum-equals-k/"
+  },
+  {
+    "题号": "239",
+    "题名": "滑动窗口最大值",
+    "分类": "子串",
+    "难度": "困难",
+    "文件": "problems/239.sliding-window-maximum.py",
+    "原题": "https://leetcode.cn/problems/sliding-window-maximum/"
+  },
+  {
+    "题号": "76",
+    "题名": "最小覆盖子串",
+    "分类": "子串",
+    "难度": "困难",
+    "文件": "problems/76.minimum-window-substring.py",
+    "原题": "https://leetcode.cn/problems/minimum-window-substring/"
+  },
+  {
+    "题号": "53",
+    "题名": "最大子数组和",
+    "分类": "普通数组",
+    "难度": "中等",
+    "文件": "problems/53.maximum-subarray.py",
+    "原题": "https://leetcode.cn/problems/maximum-subarray/"
+  },
+  {
+    "题号": "56",
+    "题名": "合并区间",
+    "分类": "普通数组",
+    "难度": "中等",
+    "文件": "problems/56.merge-intervals.py",
+    "原题": "https://leetcode.cn/problems/merge-intervals/"
+  },
+  {
+    "题号": "189",
+    "题名": "轮转数组",
+    "分类": "普通数组",
+    "难度": "中等",
+    "文件": "problems/189.rotate-array.py",
+    "原题": "https://leetcode.cn/problems/rotate-array/"
+  },
+  {
+    "题号": "238",
+    "题名": "除了自身以外数组的乘积",
+    "分类": "普通数组",
+    "难度": "中等",
+    "文件": "problems/238.product-of-array-except-self.py",
+    "原题": "https://leetcode.cn/problems/product-of-array-except-self/"
+  },
+  {
+    "题号": "41",
+    "题名": "缺失的第一个正数",
+    "分类": "普通数组",
+    "难度": "困难",
+    "文件": "problems/41.first-missing-positive.py",
+    "原题": "https://leetcode.cn/problems/first-missing-positive/"
+  },
+  {
+    "题号": "73",
+    "题名": "矩阵置零",
+    "分类": "矩阵",
+    "难度": "中等",
+    "文件": "problems/73.set-matrix-zeroes.py",
+    "原题": "https://leetcode.cn/problems/set-matrix-zeroes/"
+  },
+  {
+    "题号": "54",
+    "题名": "螺旋矩阵",
+    "分类": "矩阵",
+    "难度": "中等",
+    "文件": "problems/54.spiral-matrix.py",
+    "原题": "https://leetcode.cn/problems/spiral-matrix/"
+  },
+  {
+    "题号": "48",
+    "题名": "旋转图像",
+    "分类": "矩阵",
+    "难度": "中等",
+    "文件": "problems/48.rotate-image.py",
+    "原题": "https://leetcode.cn/problems/rotate-image/"
+  },
+  {
+    "题号": "240",
+    "题名": "搜索二维矩阵 II",
+    "分类": "矩阵",
+    "难度": "中等",
+    "文件": "problems/240.search-a-2d-matrix-ii.py",
+    "原题": "https://leetcode.cn/problems/search-a-2d-matrix-ii/"
+  },
+  {
+    "题号": "160",
+    "题名": "相交链表",
+    "分类": "链表",
+    "难度": "简单",
+    "文件": "problems/160.intersection-of-two-linked-lists.py",
+    "原题": "https://leetcode.cn/problems/intersection-of-two-linked-lists/"
+  },
+  {
+    "题号": "206",
+    "题名": "反转链表",
+    "分类": "链表",
+    "难度": "简单",
+    "文件": "problems/206.reverse-linked-list.py",
+    "原题": "https://leetcode.cn/problems/reverse-linked-list/"
+  },
+  {
+    "题号": "234",
+    "题名": "回文链表",
+    "分类": "链表",
+    "难度": "简单",
+    "文件": "problems/234.palindrome-linked-list.py",
+    "原题": "https://leetcode.cn/problems/palindrome-linked-list/"
+  },
+  {
+    "题号": "141",
+    "题名": "环形链表",
+    "分类": "链表",
+    "难度": "简单",
+    "文件": "problems/141.linked-list-cycle.py",
+    "原题": "https://leetcode.cn/problems/linked-list-cycle/"
+  },
+  {
+    "题号": "142",
+    "题名": "环形链表 II",
+    "分类": "链表",
+    "难度": "中等",
+    "文件": "problems/142.linked-list-cycle-ii.py",
+    "原题": "https://leetcode.cn/problems/linked-list-cycle-ii/"
+  },
+  {
+    "题号": "21",
+    "题名": "合并两个有序链表",
+    "分类": "链表",
+    "难度": "简单",
+    "文件": "problems/21.merge-two-sorted-lists.py",
+    "原题": "https://leetcode.cn/problems/merge-two-sorted-lists/"
+  },
+  {
+    "题号": "2",
+    "题名": "两数相加",
+    "分类": "链表",
+    "难度": "中等",
+    "文件": "problems/2.add-two-numbers.py",
+    "原题": "https://leetcode.cn/problems/add-two-numbers/"
+  },
+  {
+    "题号": "19",
+    "题名": "删除链表的倒数第 N 个结点",
+    "分类": "链表",
+    "难度": "中等",
+    "文件": "problems/19.remove-nth-node-from-end-of-list.py",
+    "原题": "https://leetcode.cn/problems/remove-nth-node-from-end-of-list/"
+  },
+  {
+    "题号": "24",
+    "题名": "两两交换链表中的节点",
+    "分类": "链表",
+    "难度": "中等",
+    "文件": "problems/24.swap-nodes-in-pairs.py",
+    "原题": "https://leetcode.cn/problems/swap-nodes-in-pairs/"
+  },
+  {
+    "题号": "25",
+    "题名": "K 个一组翻转链表",
+    "分类": "链表",
+    "难度": "困难",
+    "文件": "problems/25.reverse-nodes-in-k-group.py",
+    "原题": "https://leetcode.cn/problems/reverse-nodes-in-k-group/"
+  },
+  {
+    "题号": "138",
+    "题名": "随机链表的复制",
+    "分类": "链表",
+    "难度": "中等",
+    "文件": "problems/138.copy-list-with-random-pointer.py",
+    "原题": "https://leetcode.cn/problems/copy-list-with-random-pointer/"
+  },
+  {
+    "题号": "148",
+    "题名": "排序链表",
+    "分类": "链表",
+    "难度": "中等",
+    "文件": "problems/148.sort-list.py",
+    "原题": "https://leetcode.cn/problems/sort-list/"
+  },
+  {
+    "题号": "23",
+    "题名": "合并 K 个升序链表",
+    "分类": "链表",
+    "难度": "困难",
+    "文件": "problems/23.merge-k-sorted-lists.py",
+    "原题": "https://leetcode.cn/problems/merge-k-sorted-lists/"
+  },
+  {
+    "题号": "146",
+    "题名": "LRU 缓存",
+    "分类": "链表",
+    "难度": "中等",
+    "文件": "problems/146.lru-cache.py",
+    "原题": "https://leetcode.cn/problems/lru-cache/"
+  },
+  {
+    "题号": "94",
+    "题名": "二叉树的中序遍历",
+    "分类": "二叉树",
+    "难度": "简单",
+    "文件": "problems/94.binary-tree-inorder-traversal.py",
+    "原题": "https://leetcode.cn/problems/binary-tree-inorder-traversal/"
+  },
+  {
+    "题号": "104",
+    "题名": "二叉树的最大深度",
+    "分类": "二叉树",
+    "难度": "简单",
+    "文件": "problems/104.maximum-depth-of-binary-tree.py",
+    "原题": "https://leetcode.cn/problems/maximum-depth-of-binary-tree/"
+  },
+  {
+    "题号": "226",
+    "题名": "翻转二叉树",
+    "分类": "二叉树",
+    "难度": "简单",
+    "文件": "problems/226.invert-binary-tree.py",
+    "原题": "https://leetcode.cn/problems/invert-binary-tree/"
+  },
+  {
+    "题号": "101",
+    "题名": "对称二叉树",
+    "分类": "二叉树",
+    "难度": "简单",
+    "文件": "problems/101.symmetric-tree.py",
+    "原题": "https://leetcode.cn/problems/symmetric-tree/"
+  },
+  {
+    "题号": "543",
+    "题名": "二叉树的直径",
+    "分类": "二叉树",
+    "难度": "简单",
+    "文件": "problems/543.diameter-of-binary-tree.py",
+    "原题": "https://leetcode.cn/problems/diameter-of-binary-tree/"
+  },
+  {
+    "题号": "102",
+    "题名": "二叉树的层序遍历",
+    "分类": "二叉树",
+    "难度": "中等",
+    "文件": "problems/102.binary-tree-level-order-traversal.py",
+    "原题": "https://leetcode.cn/problems/binary-tree-level-order-traversal/"
+  },
+  {
+    "题号": "108",
+    "题名": "将有序数组转换为二叉搜索树",
+    "分类": "二叉树",
+    "难度": "简单",
+    "文件": "problems/108.convert-sorted-array-to-binary-search-tree.py",
+    "原题": "https://leetcode.cn/problems/convert-sorted-array-to-binary-search-tree/"
+  },
+  {
+    "题号": "98",
+    "题名": "验证二叉搜索树",
+    "分类": "二叉树",
+    "难度": "中等",
+    "文件": "problems/98.validate-binary-search-tree.py",
+    "原题": "https://leetcode.cn/problems/validate-binary-search-tree/"
+  },
+  {
+    "题号": "230",
+    "题名": "二叉搜索树中第 K 小的元素",
+    "分类": "二叉树",
+    "难度": "中等",
+    "文件": "problems/230.kth-smallest-element-in-a-bst.py",
+    "原题": "https://leetcode.cn/problems/kth-smallest-element-in-a-bst/"
+  },
+  {
+    "题号": "199",
+    "题名": "二叉树的右视图",
+    "分类": "二叉树",
+    "难度": "中等",
+    "文件": "problems/199.binary-tree-right-side-view.py",
+    "原题": "https://leetcode.cn/problems/binary-tree-right-side-view/"
+  },
+  {
+    "题号": "114",
+    "题名": "二叉树展开为链表",
+    "分类": "二叉树",
+    "难度": "中等",
+    "文件": "problems/114.flatten-binary-tree-to-linked-list.py",
+    "原题": "https://leetcode.cn/problems/flatten-binary-tree-to-linked-list/"
+  },
+  {
+    "题号": "105",
+    "题名": "从前序与中序遍历序列构造二叉树",
+    "分类": "二叉树",
+    "难度": "中等",
+    "文件": "problems/105.construct-binary-tree-from-preorder-and-inorder-traversal.py",
+    "原题": "https://leetcode.cn/problems/construct-binary-tree-from-preorder-and-inorder-traversal/"
+  },
+  {
+    "题号": "437",
+    "题名": "路径总和 III",
+    "分类": "二叉树",
+    "难度": "中等",
+    "文件": "problems/437.path-sum-iii.py",
+    "原题": "https://leetcode.cn/problems/path-sum-iii/"
+  },
+  {
+    "题号": "236",
+    "题名": "二叉树的最近公共祖先",
+    "分类": "二叉树",
+    "难度": "中等",
+    "文件": "problems/236.lowest-common-ancestor-of-a-binary-tree.py",
+    "原题": "https://leetcode.cn/problems/lowest-common-ancestor-of-a-binary-tree/"
+  },
+  {
+    "题号": "124",
+    "题名": "二叉树中的最大路径和",
+    "分类": "二叉树",
+    "难度": "困难",
+    "文件": "problems/124.binary-tree-maximum-path-sum.py",
+    "原题": "https://leetcode.cn/problems/binary-tree-maximum-path-sum/"
+  },
+  {
+    "题号": "200",
+    "题名": "岛屿数量",
+    "分类": "图论",
+    "难度": "中等",
+    "文件": "problems/200.number-of-islands.py",
+    "原题": "https://leetcode.cn/problems/number-of-islands/"
+  },
+  {
+    "题号": "994",
+    "题名": "腐烂的橘子",
+    "分类": "图论",
+    "难度": "中等",
+    "文件": "problems/994.rotting-oranges.py",
+    "原题": "https://leetcode.cn/problems/rotting-oranges/"
+  },
+  {
+    "题号": "207",
+    "题名": "课程表",
+    "分类": "图论",
+    "难度": "中等",
+    "文件": "problems/207.course-schedule.py",
+    "原题": "https://leetcode.cn/problems/course-schedule/"
+  },
+  {
+    "题号": "208",
+    "题名": "实现 Trie (前缀树)",
+    "分类": "图论",
+    "难度": "中等",
+    "文件": "problems/208.implement-trie-prefix-tree.py",
+    "原题": "https://leetcode.cn/problems/implement-trie-prefix-tree/"
+  },
+  {
+    "题号": "46",
+    "题名": "全排列",
+    "分类": "回溯",
+    "难度": "中等",
+    "文件": "problems/46.permutations.py",
+    "原题": "https://leetcode.cn/problems/permutations/"
+  },
+  {
+    "题号": "78",
+    "题名": "子集",
+    "分类": "回溯",
+    "难度": "中等",
+    "文件": "problems/78.subsets.py",
+    "原题": "https://leetcode.cn/problems/subsets/"
+  },
+  {
+    "题号": "17",
+    "题名": "电话号码的字母组合",
+    "分类": "回溯",
+    "难度": "中等",
+    "文件": "problems/17.letter-combinations-of-a-phone-number.py",
+    "原题": "https://leetcode.cn/problems/letter-combinations-of-a-phone-number/"
+  },
+  {
+    "题号": "39",
+    "题名": "组合总和",
+    "分类": "回溯",
+    "难度": "中等",
+    "文件": "problems/39.combination-sum.py",
+    "原题": "https://leetcode.cn/problems/combination-sum/"
+  },
+  {
+    "题号": "22",
+    "题名": "括号生成",
+    "分类": "回溯",
+    "难度": "中等",
+    "文件": "problems/22.generate-parentheses.py",
+    "原题": "https://leetcode.cn/problems/generate-parentheses/"
+  },
+  {
+    "题号": "79",
+    "题名": "单词搜索",
+    "分类": "回溯",
+    "难度": "中等",
+    "文件": "problems/79.word-search.py",
+    "原题": "https://leetcode.cn/problems/word-search/"
+  },
+  {
+    "题号": "131",
+    "题名": "分割回文串",
+    "分类": "回溯",
+    "难度": "中等",
+    "文件": "problems/131.palindrome-partitioning.py",
+    "原题": "https://leetcode.cn/problems/palindrome-partitioning/"
+  },
+  {
+    "题号": "51",
+    "题名": "N 皇后",
+    "分类": "回溯",
+    "难度": "困难",
+    "文件": "problems/51.n-queens.py",
+    "原题": "https://leetcode.cn/problems/n-queens/"
+  },
+  {
+    "题号": "35",
+    "题名": "搜索插入位置",
+    "分类": "二分查找",
+    "难度": "简单",
+    "文件": "problems/35.search-insert-position.py",
+    "原题": "https://leetcode.cn/problems/search-insert-position/"
+  },
+  {
+    "题号": "74",
+    "题名": "搜索二维矩阵",
+    "分类": "二分查找",
+    "难度": "中等",
+    "文件": "problems/74.search-a-2d-matrix.py",
+    "原题": "https://leetcode.cn/problems/search-a-2d-matrix/"
+  },
+  {
+    "题号": "34",
+    "题名": "在排序数组中查找元素的第一个和最后一个位置",
+    "分类": "二分查找",
+    "难度": "中等",
+    "文件": "problems/34.find-first-and-last-position-of-element-in-sorted-array.py",
+    "原题": "https://leetcode.cn/problems/find-first-and-last-position-of-element-in-sorted-array/"
+  },
+  {
+    "题号": "33",
+    "题名": "搜索旋转排序数组",
+    "分类": "二分查找",
+    "难度": "中等",
+    "文件": "problems/33.search-in-rotated-sorted-array.py",
+    "原题": "https://leetcode.cn/problems/search-in-rotated-sorted-array/"
+  },
+  {
+    "题号": "153",
+    "题名": "寻找旋转排序数组中的最小值",
+    "分类": "二分查找",
+    "难度": "中等",
+    "文件": "problems/153.find-minimum-in-rotated-sorted-array.py",
+    "原题": "https://leetcode.cn/problems/find-minimum-in-rotated-sorted-array/"
+  },
+  {
+    "题号": "4",
+    "题名": "寻找两个正序数组的中位数",
+    "分类": "二分查找",
+    "难度": "困难",
+    "文件": "problems/4.median-of-two-sorted-arrays.py",
+    "原题": "https://leetcode.cn/problems/median-of-two-sorted-arrays/"
+  },
+  {
+    "题号": "20",
+    "题名": "有效的括号",
+    "分类": "栈",
+    "难度": "简单",
+    "文件": "problems/20.valid-parentheses.py",
+    "原题": "https://leetcode.cn/problems/valid-parentheses/"
+  },
+  {
+    "题号": "155",
+    "题名": "最小栈",
+    "分类": "栈",
+    "难度": "中等",
+    "文件": "problems/155.min-stack.py",
+    "原题": "https://leetcode.cn/problems/min-stack/"
+  },
+  {
+    "题号": "394",
+    "题名": "字符串解码",
+    "分类": "栈",
+    "难度": "中等",
+    "文件": "problems/394.decode-string.py",
+    "原题": "https://leetcode.cn/problems/decode-string/"
+  },
+  {
+    "题号": "739",
+    "题名": "每日温度",
+    "分类": "栈",
+    "难度": "中等",
+    "文件": "problems/739.daily-temperatures.py",
+    "原题": "https://leetcode.cn/problems/daily-temperatures/"
+  },
+  {
+    "题号": "84",
+    "题名": "柱状图中最大的矩形",
+    "分类": "栈",
+    "难度": "困难",
+    "文件": "problems/84.largest-rectangle-in-histogram.py",
+    "原题": "https://leetcode.cn/problems/largest-rectangle-in-histogram/"
+  },
+  {
+    "题号": "215",
+    "题名": "数组中的第K个最大元素",
+    "分类": "堆",
+    "难度": "中等",
+    "文件": "problems/215.kth-largest-element-in-an-array.py",
+    "原题": "https://leetcode.cn/problems/kth-largest-element-in-an-array/"
+  },
+  {
+    "题号": "347",
+    "题名": "前 K 个高频元素",
+    "分类": "堆",
+    "难度": "中等",
+    "文件": "problems/347.top-k-frequent-elements.py",
+    "原题": "https://leetcode.cn/problems/top-k-frequent-elements/"
+  },
+  {
+    "题号": "295",
+    "题名": "数据流的中位数",
+    "分类": "堆",
+    "难度": "困难",
+    "文件": "problems/295.find-median-from-data-stream.py",
+    "原题": "https://leetcode.cn/problems/find-median-from-data-stream/"
+  },
+  {
+    "题号": "121",
+    "题名": "买卖股票的最佳时机",
+    "分类": "贪心算法",
+    "难度": "简单",
+    "文件": "problems/121.best-time-to-buy-and-sell-stock.py",
+    "原题": "https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/"
+  },
+  {
+    "题号": "55",
+    "题名": "跳跃游戏",
+    "分类": "贪心算法",
+    "难度": "中等",
+    "文件": "problems/55.jump-game.py",
+    "原题": "https://leetcode.cn/problems/jump-game/"
+  },
+  {
+    "题号": "45",
+    "题名": "跳跃游戏 II",
+    "分类": "贪心算法",
+    "难度": "中等",
+    "文件": "problems/45.jump-game-ii.py",
+    "原题": "https://leetcode.cn/problems/jump-game-ii/"
+  },
+  {
+    "题号": "763",
+    "题名": "划分字母区间",
+    "分类": "贪心算法",
+    "难度": "中等",
+    "文件": "problems/763.partition-labels.py",
+    "原题": "https://leetcode.cn/problems/partition-labels/"
+  },
+  {
+    "题号": "70",
+    "题名": "爬楼梯",
+    "分类": "动态规划",
+    "难度": "简单",
+    "文件": "problems/70.climbing-stairs.py",
+    "原题": "https://leetcode.cn/problems/climbing-stairs/"
+  },
+  {
+    "题号": "118",
+    "题名": "杨辉三角",
+    "分类": "动态规划",
+    "难度": "简单",
+    "文件": "problems/118.pascals-triangle.py",
+    "原题": "https://leetcode.cn/problems/pascals-triangle/"
+  },
+  {
+    "题号": "198",
+    "题名": "打家劫舍",
+    "分类": "动态规划",
+    "难度": "中等",
+    "文件": "problems/198.house-robber.py",
+    "原题": "https://leetcode.cn/problems/house-robber/"
+  },
+  {
+    "题号": "279",
+    "题名": "完全平方数",
+    "分类": "动态规划",
+    "难度": "中等",
+    "文件": "problems/279.perfect-squares.py",
+    "原题": "https://leetcode.cn/problems/perfect-squares/"
+  },
+  {
+    "题号": "322",
+    "题名": "零钱兑换",
+    "分类": "动态规划",
+    "难度": "中等",
+    "文件": "problems/322.coin-change.py",
+    "原题": "https://leetcode.cn/problems/coin-change/"
+  },
+  {
+    "题号": "139",
+    "题名": "单词拆分",
+    "分类": "动态规划",
+    "难度": "中等",
+    "文件": "problems/139.word-break.py",
+    "原题": "https://leetcode.cn/problems/word-break/"
+  },
+  {
+    "题号": "300",
+    "题名": "最长递增子序列",
+    "分类": "动态规划",
+    "难度": "中等",
+    "文件": "problems/300.longest-increasing-subsequence.py",
+    "原题": "https://leetcode.cn/problems/longest-increasing-subsequence/"
+  },
+  {
+    "题号": "152",
+    "题名": "乘积最大子数组",
+    "分类": "动态规划",
+    "难度": "中等",
+    "文件": "problems/152.maximum-product-subarray.py",
+    "原题": "https://leetcode.cn/problems/maximum-product-subarray/"
+  },
+  {
+    "题号": "416",
+    "题名": "分割等和子集",
+    "分类": "动态规划",
+    "难度": "中等",
+    "文件": "problems/416.partition-equal-subset-sum.py",
+    "原题": "https://leetcode.cn/problems/partition-equal-subset-sum/"
+  },
+  {
+    "题号": "32",
+    "题名": "最长有效括号",
+    "分类": "动态规划",
+    "难度": "困难",
+    "文件": "problems/32.longest-valid-parentheses.py",
+    "原题": "https://leetcode.cn/problems/longest-valid-parentheses/"
+  },
+  {
+    "题号": "62",
+    "题名": "不同路径",
+    "分类": "多维动态规划",
+    "难度": "中等",
+    "文件": "problems/62.unique-paths.py",
+    "原题": "https://leetcode.cn/problems/unique-paths/"
+  },
+  {
+    "题号": "64",
+    "题名": "最小路径和",
+    "分类": "多维动态规划",
+    "难度": "中等",
+    "文件": "problems/64.minimum-path-sum.py",
+    "原题": "https://leetcode.cn/problems/minimum-path-sum/"
+  },
+  {
+    "题号": "5",
+    "题名": "最长回文子串",
+    "分类": "多维动态规划",
+    "难度": "中等",
+    "文件": "problems/5.longest-palindromic-substring.py",
+    "原题": "https://leetcode.cn/problems/longest-palindromic-substring/"
+  },
+  {
+    "题号": "1143",
+    "题名": "最长公共子序列",
+    "分类": "多维动态规划",
+    "难度": "中等",
+    "文件": "problems/1143.longest-common-subsequence.py",
+    "原题": "https://leetcode.cn/problems/longest-common-subsequence/"
+  },
+  {
+    "题号": "72",
+    "题名": "编辑距离",
+    "分类": "多维动态规划",
+    "难度": "中等",
+    "文件": "problems/72.edit-distance.py",
+    "原题": "https://leetcode.cn/problems/edit-distance/"
+  },
+  {
+    "题号": "136",
+    "题名": "只出现一次的数字",
+    "分类": "技巧",
+    "难度": "简单",
+    "文件": "problems/136.single-number.py",
+    "原题": "https://leetcode.cn/problems/single-number/"
+  },
+  {
+    "题号": "169",
+    "题名": "多数元素",
+    "分类": "技巧",
+    "难度": "简单",
+    "文件": "problems/169.majority-element.py",
+    "原题": "https://leetcode.cn/problems/majority-element/"
+  },
+  {
+    "题号": "75",
+    "题名": "颜色分类",
+    "分类": "技巧",
+    "难度": "中等",
+    "文件": "problems/75.sort-colors.py",
+    "原题": "https://leetcode.cn/problems/sort-colors/"
+  },
+  {
+    "题号": "31",
+    "题名": "下一个排列",
+    "分类": "技巧",
+    "难度": "中等",
+    "文件": "problems/31.next-permutation.py",
+    "原题": "https://leetcode.cn/problems/next-permutation/"
+  },
+  {
+    "题号": "287",
+    "题名": "寻找重复数",
+    "分类": "技巧",
+    "难度": "中等",
+    "文件": "problems/287.find-the-duplicate-number.py",
+    "原题": "https://leetcode.cn/problems/find-the-duplicate-number/"
+  }
+]
